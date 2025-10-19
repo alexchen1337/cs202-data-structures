@@ -1,0 +1,16 @@
+Alex Chen
+report.txt for nqueens (Lab 7)
+
+boards with constraints for size 8: 2057
+boards with constraints for size 10: 35539
+
+- # of Boards considered with contraint(s) for n = 10
+1. The benefit of using a recursive method is obviously writing code in a more concise way, but also it helps consider
+every case of nqueens, while checking if theboard is valid after each board is created. When a queen is not in a valid position,
+we move the queen until it works and backtracks until the whole entire board is correct. Recurison also considers all cases, where
+if we tried to do this problem without recursion, there would probably be many cases that are missed
+
+2.The advantages of constraining the search space to valid solutions is that there is no reason to keep searching
+after we already know a board is invalid. We identify that a board is invalid immediately instead of having to go through
+an 'n' amount of more placements, which increases the efficiency of the program. There is also a reduction in complexity,
+as there are less queens to check in general, and resources are managed more efficiently as well.
